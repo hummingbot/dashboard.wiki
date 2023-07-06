@@ -2,7 +2,7 @@ Welcome to the wiki for the Hummingbot Dashboard Community Project!
 
 ## About
 
-Hummingbot Dashboard is a control center for Hummingbot instances, built as a decentralized community project. See the [launch blog post](https://blog.hummingbot.org/hummingbot-dashboard-community-project/)](https://blog.hummingbot.org/hummingbot-dashboard-community-project/) for more information.
+Hummingbot Dashboard is a control center for Hummingbot instances, built as a decentralized community project. See the [launch blog post](https://blog.hummingbot.org/hummingbot-dashboard-community-project/) for more information.
 
 ## Updates
 
