@@ -15,6 +15,19 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 - [June 21, 2023](/hummingbot/dashboard/wiki/2023-06-21)
 - [July 5, 2023](/hummingbot/dashboard/wiki/2023‐07‐05)
 
+## Pages
+
+- 🏠 Main
+- 🚀 Strategy Performance
+- 🐙 Bot Orchestration
+- ⚙️ Backtesting
+- ⛏ Miner Dashboard
+- 🗂 Candles Downloader
+- 🧙‍♂️ XE Token Analyzer
+- 🧳 Hummingbot DB
+- 📋 Data
+
+
 ## Backlog
 
 See the [Dashboard Backlog](https://github.com/orgs/hummingbot/projects/14) for a list of the currently outstanding tasks and owners.
