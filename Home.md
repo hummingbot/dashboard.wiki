@@ -12,7 +12,7 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 
 ## Meeting Notes
 
-- June 21, 2023
+- [June 21, 2023](/2023-06-21)
 - July 5, 2023
 
 ## Pages
