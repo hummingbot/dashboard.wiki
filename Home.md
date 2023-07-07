@@ -15,10 +15,6 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 - [June 21, 2023](/hummingbot/dashboard/wiki/2023-06-21)
 - [July 5, 2023](/hummingbot/dashboard/wiki/2023‐07‐05)
 
-## Pages
+## Backlog
 
-List of pages and owners - TBD
-
-## Project
-
-Link to project board - TBD
+See the [Dashboard Backlog](https://github.com/orgs/hummingbot/projects/14) for a list of the currently outstanding tasks and owners.
