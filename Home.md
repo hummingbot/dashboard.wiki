@@ -19,8 +19,10 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 
 Each sub-page in Dashboard is maintained by 1-2 community members:
 
-- [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main)
-- 🚀 Strategy Performance
+| Page | Owner 1 | Owner 2 |
+|------|---------|---------|
+| [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main) | [fengtality](https://github.com/fengtality) | Discord: cryptoJorge |
+| 🚀 Strategy Performance | [rkc2000](https://github.com/rkc2000) | [tomasgaudino](https://github.com/tomasgaudino) |
 - 🐙 Bot Orchestration
 - ⚙️ Backtesting
 - ⛏ Miner Dashboard
