@@ -17,6 +17,8 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 
 ## Pages
 
+Each sub-page in Dashboard is maintained by 1-2 community members:
+
 - [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main)
 - 🚀 Strategy Performance
 - 🐙 Bot Orchestration
