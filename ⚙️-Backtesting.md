@@ -1,0 +1,23 @@
+## Description
+
+Backtest strategies
+
+## Scope
+
+* ⚙️ Backtesting page
+* Integration with Optuna framework
+
+## Maintainers
+
+* [cardosofede](https://github.com/cardosofede) (Discord: dardonacci)
+* [tomasgaudino](https://github.com/tomasgaudino) (Discord: drupman)
+
+## Tasks
+
+- [ ]  Adapt the page to the standards for all pages
+- [ ]  Design UI
+    - Other edge cases?
+- [ ]  Improve date time filter (now is dynamic so probably will be good to wrap all the filters in an st.form
+- [ ]  Candles graph: once we load the data based on the initial filter, we have to show the candles. The problem is that streamlit gets really slow when it’s displaying more than x candles. The solution will be adding a limit of candles to show and pagination to move all over the time available.
+- [ ]  The text annotations of PNL and base inventory change were removed since in a lower timeframe and as we don’t have maximum candles to display it was impossible to read. We should add them again and also evaluate the frequency that we are going to use to display the updates in the PNL and Base inventory change
+- [ ]  Adapt the page to the standards for all pages
