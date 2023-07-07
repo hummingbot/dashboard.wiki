@@ -9,7 +9,7 @@ Analyze a single-market bot's performance
 
 ## Maintainers
 
-* [cardosofede](https://github.com/cardosofede) (Discord: dardonacci)
+* [rkc2000](https://github.com/rkc2000) (Discord: jamesPmagic)
 * [tomasgaudino](https://github.com/tomasgaudino) (Discord: drupman)
 
 ## Tasks
