@@ -1,4 +1,4 @@
 ## Meeting Notes
 
-- June 21, 2023
-- July 5, 2023
+- [2023-06-21](meeting-notes/2023-06-21)
+- [2023-07-05](meeting-notes/2023-07-05)
