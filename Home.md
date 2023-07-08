@@ -21,7 +21,7 @@ Each sub-page in Dashboard is maintained by 1-2 community members:
 
 | Page | Maintainer 1 | Maintainer 2 |
 |------|---------|---------|
-| [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main) | [fengtality](https://github.com/fengtality) | Discord: cryptoJorge |
+| [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main) | [fengtality](https://github.com/fengtality) | (Discord: cryptoJorge) |
 | [🚀 Strategy Performance](/hummingbot/dashboard/wiki/🚀-Strategy-Performance) | [rkc2000](https://github.com/rkc2000) | [tomasgaudino](https://github.com/tomasgaudino) |
 | [🐙 Bot Orchestration](/hummingbot/dashboard/wiki/🐙-Bot-Orchestration) | [fengtality](https://github.com/fengtality) |
 | [⚙️ Backtesting](/hummingbot/dashboard/wiki/⚙️-Backtesting) | [cardosofede](https://github.com/cardosofede) | [tomasgaudino](https://github.com/tomasgaudino) |
