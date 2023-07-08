@@ -14,7 +14,7 @@ Analyze a single-market bot's performance
 
 ## Tasks
 
-*Please edit!**
+*Please edit!*
 
 - [ ]  Improve error handling
     - Databases without trades
