@@ -19,19 +19,22 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 
 Each sub-page in Dashboard is maintained by 1-2 community members:
 
-| Page | Owner 1 | Owner 2 |
+| Page | Maintainer 1 | Maintainer 2 |
 |------|---------|---------|
 | [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main) | [fengtality](https://github.com/fengtality) | Discord: cryptoJorge |
 | [🚀 Strategy Performance](/hummingbot/dashboard/wiki/🚀-Strategy-Performance) | [rkc2000](https://github.com/rkc2000) | [tomasgaudino](https://github.com/tomasgaudino) |
-- 🐙 Bot Orchestration
-- ⚙️ Backtesting
-- ⛏ Miner Dashboard
+| [🐙 Bot Orchestration](/hummingbot/dashboard/wiki/🐙-Bot-Orchestration) | [fengtality](https://github.com/fengtality) |
+| [⚙️ Backtesting](/hummingbot/dashboard/wiki/⚙️-Backtesting) | [cardosofede](https://github.com/cardosofede) | [tomasgaudino](https://github.com/tomasgaudino) |
+| [Miner Dashboard](/hummingbot/dashboard/wiki/⛏-Miner-Dashboard) | (Discord: hbminerfan) | (Discord: hbminerfan) |
+
+These pages are currently unassigned and need maintainers:
+
 - 🗂 Candles Downloader
 - 🧙‍♂️ XE Token Analyzer
 - 🧳 Hummingbot DB
 - 📋 Data
 
 
-## Backlog
+## Task Backlog
 
 See the [Dashboard Backlog](https://github.com/orgs/hummingbot/projects/14) for a list of the currently outstanding tasks and owners.
