@@ -4,11 +4,12 @@ Welcome to the wiki for the Hummingbot Dashboard Community Project!
 
 Hummingbot Dashboard is a control center for Hummingbot instances, built as a decentralized community project. See the [launch blog post](https://blog.hummingbot.org/hummingbot-dashboard-community-project/) for more information.
 
-## Updates
+## Logistics
 
 - Join  bi-weekly public sprint planning meetings for Dashboard on the **#community-video-calls** channel on [Discord](https://discord.gg/hummingbot)
-- Chat about Dashboard in the **#dashboard** channel
-- Recaps and recordings will be posted below
+- Organize with fellow maintainers in the **#dashboard-group** channel
+- Publish public updates in the **#dashboard** channel
+- Post recaps and recordings below
 
 ## Meeting Notes
 
