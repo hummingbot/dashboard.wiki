@@ -18,6 +18,7 @@ Analyze a single-market bot's performance
 
 - [ ]  Improve error handling
     - Databases without trades
+    - Database corrupt files (I've tried to dump a database during an open order and I got an error) 
     - Other edge cases?
 - [ ]  Improve date time filter (now is dynamic so probably will be good to wrap all the filters in an st.form
 - [ ]  Candles graph: once we load the data based on the initial filter, we have to show the candles. The problem is that streamlit gets really slow when it’s displaying more than x candles. The solution will be adding a limit of candles to show and pagination to move all over the time available.
