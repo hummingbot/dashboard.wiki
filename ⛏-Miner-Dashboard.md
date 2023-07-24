@@ -9,8 +9,8 @@ Analyze a Hummingbot Miner user's bots and rewards
 
 ## Maintainers
 
-* (Discord: hbminerfan)
-* (Discord: ctraderxt)
+* [hbminerfan](https://github.com/hbminerfan)
+* [ctraderxt](https://github.com/ctraderxt)
 
 ## Tasks
 
