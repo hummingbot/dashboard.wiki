@@ -27,16 +27,16 @@ Backtest strategies
 Page structure:
 
 - Tab 1: Create strategy
-    - 1) Select strategy type: according to selected option should fetch different type of templates
-	a) Directional (starting point)
-	b) Market making (not now)
-	c) Grid (not now)
-	d) Etc..
-    - 2) Set strategy name
-    - 3) Press "Generate button"
-    - 4) A code editor should appear with class names replaced with the strategy name
-    - 5) At this point you can edit the strategy code and...
-        a) Copy and share your code without affecting streamlit behaviour
-        b) Save your script in the default path: /quants_lab/strategy/experiments/your_strategy_name.py
+    - Select strategy type: according to selected option should fetch different type of templates
+        - Directional (starting point)
+        - Market making (not now)
+        - Grid (not now)
+        - Etc..
+    - Set strategy name
+    - Press "Generate button"
+    - A code editor should appear with class names replaced with the strategy name
+    - At this point you can edit the strategy code and...
+        - Copy and share your code without affecting streamlit behaviour
+        - Save your script in the default path: /quants_lab/strategy/experiments/your_strategy_name.py
 
 - Tab 2: Modify strategy
