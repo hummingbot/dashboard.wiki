@@ -27,7 +27,7 @@ Backtest strategies
 Page structure:
 
 - Tab 1: Create strategy
-    - 1) Select strategy type: select box returning a template script
+    - 1) Select strategy type: according to selected option should fetch different type of templates
 	a) Directional (starting point)
 	b) Market making (not now)
 	c) Grid (not now)
