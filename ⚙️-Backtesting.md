@@ -46,3 +46,21 @@ Page structure:
     - At this point you can edit the strategy code and...
         - Copy and share your code without affecting streamlit behaviour
         - Override your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
+
+- Tab 3: Backtest
+    - Select script from default path (/quants_lab/strategy/experiments/)
+    - Set strategy parameters previously defined in StrategyExampleConfig
+    - Set candlestick config: 
+         - Add positions 
+         - Add volume 
+         - Add PnL
+    - Set position config:  
+         - Order amount 
+         - Leverage 
+         - Initial portfolio 
+         - Time limit 
+         - Take profit multiplier 
+         - Stop loss multiplier
+    - Press "Run backtesting button"
+         - Show visualizations 
+             - TBD
