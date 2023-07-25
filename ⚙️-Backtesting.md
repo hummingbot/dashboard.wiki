@@ -37,6 +37,12 @@ Page structure:
     - A code editor should appear with class names replaced with the strategy name
     - At this point you can edit the strategy code and...
         - Copy and share your code without affecting streamlit behaviour
-        - Save your script in the default path: /quants_lab/strategy/experiments/your_strategy_name.py
+        - Save your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
 
 - Tab 2: Modify strategy
+    - Select script from default path (/quants_lab/strategy/experiments/)
+    - Press "Open file" button
+    - A code editor should appear with the selected file content
+    - At this point you can edit the strategy code and...
+        - Copy and share your code without affecting streamlit behaviour
+        - Override your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
