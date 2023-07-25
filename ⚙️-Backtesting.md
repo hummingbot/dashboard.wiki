@@ -21,3 +21,22 @@ Backtest strategies
 - [ ]  Candles graph: once we load the data based on the initial filter, we have to show the candles. The problem is that streamlit gets really slow when it’s displaying more than x candles. The solution will be adding a limit of candles to show and pagination to move all over the time available.
 - [ ]  The text annotations of PNL and base inventory change were removed since in a lower timeframe and as we don’t have maximum candles to display it was impossible to read. We should add them again and also evaluate the frequency that we are going to use to display the updates in the PNL and Base inventory change
 - [ ]  Adapt the page to the standards for all pages
+
+-----------------------------------------------------------------
+
+Page structure:
+
+- Tab 1: Create strategy
+    - 1) Select strategy type: select box returning a template script
+	a) Directional (starting point)
+	b) Market making (not now)
+	c) Grid (not now)
+	d) Etc..
+    - 2) Set strategy name
+    - 3) Press "Generate button"
+    - 4) A code editor should appear with class names replaced with the strategy name
+    - 5) At this point you can edit the strategy code and...
+        a) Copy and share your code without affecting streamlit behaviour
+        b) Save your script in the default path: /quants_lab/strategy/experiments/your_strategy_name.py
+
+- Tab 2: Modify strategy
