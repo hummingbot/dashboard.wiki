@@ -27,40 +27,45 @@ Backtest strategies
 Page structure:
 
 - Tab 1: Create strategy
-    - Select strategy type: according to selected option should fetch different type of templates
-        - Directional (starting point)
-        - Market making (not now)
-        - Grid (not now)
-        - Etc..
-    - Set strategy name
-    - Press "Generate button"
-    - A code editor should appear with class names replaced with the strategy name
+    - [x]  Select strategy type: according to selected option should fetch different type of templates
+        - [x]  Directional (starting point)
+        - [ ]  Market making (not now)
+        - [ ]  Grid (not now)
+        - [ ]  Etc..
+    - [x]  Set strategy name
+    - [x]  Press "Generate button"
+    - [x]  A code editor should appear with class names replaced with the strategy name
     - At this point you can edit the strategy code and...
-        - Copy and share your code without affecting streamlit behaviour
-        - Save your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
+        - [x]  Copy and share your code without affecting streamlit behaviour
+        - [x]  Save your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
 
 - Tab 2: Modify strategy
-    - Select script from default path (/quants_lab/strategy/experiments/)
-    - Press "Open file" button
-    - A code editor should appear with the selected file content
+    - [x]  Select script from default path (/quants_lab/strategy/experiments/)
+    - [x]  Press "Open file" button
+    - [x]  A code editor should appear with the selected file content
     - At this point you can edit the strategy code and...
-        - Copy and share your code without affecting streamlit behaviour
-        - Override your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
+        - [x]  Copy and share your code without affecting streamlit behaviour
+        - [x]  Override your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
 
 - Tab 3: Backtest
-    - Select script from default path (/quants_lab/strategy/experiments/)
-    - Set strategy parameters previously defined in StrategyExampleConfig
-    - Set candlestick config: 
-         - Add positions 
-         - Add volume 
-         - Add PnL
-    - Set position config:  
-         - Order amount 
-         - Leverage 
-         - Initial portfolio 
-         - Time limit 
-         - Take profit multiplier 
-         - Stop loss multiplier
-    - Press "Run backtesting button"
-         - Show visualizations 
-             - TBD
+    - [x]  Select script from default path (/quants_lab/strategy/experiments/)
+    - [x]  Set strategy parameters previously defined in StrategyExampleConfig
+    - [x]  Set candlestick config: 
+         - [x]  Add positions 
+         - [x]  Add volume 
+         - [x]  Add PnL
+    - [x]  Set position config:  
+         - [x]  Order amount 
+         - [x]  Leverage 
+         - [x]  Initial portfolio 
+         - [x]  Time limit 
+         - [x]  Take profit multiplier 
+         - [x]  Stop loss multiplier
+    - [x]  Press "Run backtesting button"
+         - [ ]  Show visualizations 
+             - [x]  Market info: exchange, trading pair
+             - [x]  General stats: start/end date, duration (hours), price change
+             - [x]  Performance metrics: net pnl, total positions, % profitable, profit factor, max drawdown, avg profit, avg minutes, sharpe ratio
+             - [x]  PnL Over Time
+             - [ ]  Paginated Candlestick
+             - [ ]  Transactions table
