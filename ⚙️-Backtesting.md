@@ -71,4 +71,6 @@ Page structure:
              - [x]  PnL Over Time
              - [ ]  Paginated Candlestick
              - [ ]  Long vs Short analysis
-             - [ ]  Transactions table
+             - [ ]  Exit types
+             - [ ]  Transactions table --> Export to csv?
+             - [ ]  All metrics table --> Export to csv?
