@@ -62,10 +62,13 @@ Page structure:
          - [x]  Take profit multiplier 
          - [x]  Stop loss multiplier
     - [x]  Press "Run backtesting button"
-         - [ ]  Show visualizations 
+         - [ ]  Show visualizations (strongly based in trading view)
              - [x]  Market info: exchange, trading pair
              - [x]  General stats: start/end date, duration (hours), price change
              - [x]  Performance metrics: net pnl, total positions, % profitable, profit factor, max drawdown, avg profit, avg minutes, sharpe ratio
+             - [ ]  More metrics? (brainstormig)
+                 - [ ] Total volume   
              - [x]  PnL Over Time
              - [ ]  Paginated Candlestick
+             - [ ]  Long vs Short analysis
              - [ ]  Transactions table
