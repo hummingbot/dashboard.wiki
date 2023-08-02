@@ -11,11 +11,12 @@ Hummingbot Dashboard is a control center for Hummingbot instances, built as a de
 - Publish public updates in the **#dashboard** channel
 - Post recaps and recordings below
 
-## Meeting Notes
+## Meeting Recordings
 
-- [June 21, 2023](/hummingbot/dashboard/wiki/2023-06-21)
-- [July 5, 2023](/hummingbot/dashboard/wiki/2023‐07‐05)
-- July 20, 2023
+- [June 21, 2023](https://www.youtube.com/watch?v=1dSl_LzzmZY)
+- [July 5, 2023](https://www.youtube.com/watch?v=bTGSxMOXNsM)
+- [July 20, 2023](https://www.youtube.com/watch?v=nvv4oqH4too)
+- August 2, 2023
 
 ## Pages
 
@@ -24,12 +25,12 @@ Each sub-page in Dashboard is maintained by 1-2 community members:
 | Page | Maintainer 1 | Maintainer 2 |
 |------|---------|---------|
 | [🏠 Main](/hummingbot/dashboard/wiki/🏠-Main) | [fengtality](https://github.com/fengtality) | (Discord: cryptoJorge) |
-| [🚀 Strategy Performance](/hummingbot/dashboard/wiki/🚀-Strategy-Performance) | [rkc2000](https://github.com/rkc2000) | [tomasgaudino](https://github.com/tomasgaudino) |
-| [🐙 Bot Orchestration](/hummingbot/dashboard/wiki/🐙-Bot-Orchestration) | [fengtality](https://github.com/fengtality) |
+| [🐙 Bot Orchestration](/hummingbot/dashboard/wiki/🐙-Bot-Orchestration) | [cardosofede](https://github.com/cardosofede)[fengtality](https://github.com/fengtality)
+| [🚀 Strategy Performance](/hummingbot/dashboard/wiki/🚀-Strategy-Performance) | [tomasgaudino](https://github.com/tomasgaudino) | [rkc2000](https://github.com/rkc2000) |
 | [⚙️ Backtesting](/hummingbot/dashboard/wiki/⚙️-Backtesting) | [cardosofede](https://github.com/cardosofede) | [tomasgaudino](https://github.com/tomasgaudino) |
 | [⛏ Miner Dashboard](/hummingbot/dashboard/wiki/⛏-Miner-Dashboard) | [hbminerfan](https://github.com/hbminerfan) | [ctraderxt](https://github.com/ctraderxt) |
 
-These pages are currently unassigned and need maintainers:
+These pages are currently unassigned:
 
 - 🗂 Candles Downloader
 - 🧙‍♂️ XE Token Analyzer
