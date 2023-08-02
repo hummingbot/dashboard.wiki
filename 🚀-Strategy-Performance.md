@@ -28,6 +28,7 @@ Analyze a single-market bot's performance
 
 If there aren't working and healthy databases:
 - [x] Show warning msg: "No trades have been recorded in the selected database
+
 If there are:
 - [x] Filters
     - [x] Select database to use
