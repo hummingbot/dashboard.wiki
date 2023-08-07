@@ -26,35 +26,43 @@ Backtest strategies
 
 Page structure:
 
-- Tab 1: Create strategy
+- Page 1: Create
     - [x]  Select strategy type: according to selected option should fetch different type of templates
         - [x]  Directional (starting point)
         - [ ]  Market making (not now)
         - [ ]  Grid (not now)
         - [ ]  Etc..
     - [x]  Set strategy name
-    - [x]  Press "Generate button"
-    - [x]  A code editor should appear with class names replaced with the strategy name
+    - [x]  Press "Create" button
+    - [x]  A code editor should appear with a specialized script
     - At this point you can edit the strategy code and...
-        - [x]  Copy and share your code without affecting streamlit behaviour
-        - [x]  Save your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
+        - [x] Manage (edit, delete) via file explorer all the experiments
+        - [x] Edit your code in a VS Code editor with multiple tabs
+        - [x] Save your changes
 
-- Tab 2: Modify strategy
-    - [x]  Select script from default path (/quants_lab/strategy/experiments/)
-    - [x]  Press "Open file" button
-    - [x]  A code editor should appear with the selected file content
-    - At this point you can edit the strategy code and...
-        - [x]  Copy and share your code without affecting streamlit behaviour
-        - [x]  Override your script in the default path (/quants_lab/strategy/experiments/your_strategy_name.py)
+- Page 2: Optimize
+    - [x] Create a study from an existing script (with optimization version label included)
+    - [x] Run n trials with Optuna from an existing study
+    - [x] Open Optuna dashboard
+    - At this point you can edit the study code and...
+        - [x] Manage (edit, delete) via file explorer all the studies
+        - [x] Edit your code in a VS Code editor with multiple tabs
+        - [x] Save your changes
 
-- Tab 3: Backtest
-    - [x]  Select script from default path (/quants_lab/strategy/experiments/)
-    - [x]  Set strategy parameters previously defined in StrategyExampleConfig
-    - [x]  Set candlestick config: 
+
+- Page 3: Analyze
+    - [x] Select Optuna database from "data/backtesting"
+    - [x] Choose a study from the selected database
+    - [x] Compare visually different trials depending on how much you can win/loss (net pnl pct vs max drawdown)
+        - [x] User can see through a hover label the experiment results
+        - [ ] User can see through a hover label the strategy / backtesting configs
+    - [x] Choose a trial (every param will be set automatically)
+    - [x] Change (if necessary) trial strategy parameters
+    - [x] Set candlestick config: 
          - [x]  Add positions 
          - [x]  Add volume 
          - [x]  Add PnL
-    - [x]  Set position config:  
+    - [x] Change (if necessary) trial backtesting parameters
          - [x]  Order amount 
          - [x]  Leverage 
          - [x]  Initial portfolio 
@@ -66,10 +74,11 @@ Page structure:
              - [x]  Market info: exchange, trading pair
              - [x]  General stats: start/end date, duration (hours), price change
              - [x]  Performance metrics: net pnl, total positions, % profitable, profit factor, max drawdown, avg profit, avg minutes, sharpe ratio
-             - [ ]  More metrics? (brainstormig)
+             - [ ]  More metrics? (brainstorming)
                  - [ ] Total volume   
              - [x]  PnL Over Time
-             - [ ]  Paginated Candlestick
+             - [x]  Candlestick
+                 - [ ] Paginated candlestick
              - [ ]  Long vs Short analysis
              - [ ]  Exit types
              - [ ]  Transactions table --> Export to csv?
