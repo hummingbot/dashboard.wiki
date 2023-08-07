@@ -83,3 +83,5 @@ Page structure:
              - [ ]  Exit types
              - [ ]  Transactions table --> Export to csv?
              - [ ]  All metrics table --> Export to csv?
+
+- Page 4: Analyze (TBD)
